@@ -1,0 +1,15 @@
+{
+    "1": {
+        "nombre": "Mewtwo",
+        "tipo": [
+            "Oscuro"
+        ],
+        "nivel": 150,
+        "habilidad": "agujero negro",
+        "movimientos": [
+            "puño sónico"
+        ],
+        "ataque": 150,
+        "defensa": 150
+    }
+}
